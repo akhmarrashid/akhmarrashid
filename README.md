@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on **SlotSenag (an AI-powered booking SaaS) and refining my full-stack skills.**<br>👯 I’m looking to collaborate on **Vue.js projects that solve real-world problems.**<br>🤝 I’m looking for help with **scaling AI architectures and transitioning from student scripts to production-ready code.**<br>🌱 I’m currently learning **advanced system architecture to build better SaaS products.**<br>⚡ Fun fact: **When I'm away from the keyboard, I'm usually either out hiking or obsessing over car engine builds.**
+🔭 I’m currently working on **SlotSenang (an AI-powered booking SaaS) and refining my full-stack skills.**<br>👯 I’m looking to collaborate on **Vue.js projects that solve real-world problems.**<br>🤝 I’m looking for help with **scaling AI architectures and transitioning from student scripts to production-ready code.**<br>🌱 I’m currently learning **advanced system architecture to build better SaaS products.**<br>⚡ Fun fact: **When I'm away from the keyboard, I'm usually either out hiking or obsessing over car engine builds.**
 
 
 ## 🌐 Socials:
