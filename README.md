@@ -30,7 +30,7 @@ I build web and mobile products for Malaysian users, from Laravel/Vue backends t
  
 ### 📫 Contact
  
-[LinkedIn]((https://www.linkedin.com/in/akhmarrashid-dev/)) · [Email](mailto:akhmarrashid@gmail.com) · [Portfolio](PORTFOLIO_URL)
+[LinkedIn](https://www.linkedin.com/in/akhmarrashid-dev/) · [Email](mailto:akhmarrashid@gmail.com) · [Portfolio](PORTFOLIO_URL)
  
 <!-- Optional: keep ONE stats card once you have 10+ public repos with real activity -->
  
