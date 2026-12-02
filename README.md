@@ -4,7 +4,7 @@
 I build web and mobile products for Malaysian users, from Laravel/Vue backends to native iOS apps.
  
 - 🔨 **Building now:** **Tabung**, a native iOS savings app (SwiftUI + SwiftData) that splits one deposit across multiple savings pots
-- 🎓 B.Sc. Information System Engineering @ UiTM Jasin · CGPA 3.74
+- 🎓 B.Sc. Information System Engineering @ UiTM Jasin
 - 🛡️ CompTIA Network+ · EC-Council ECSS. I care about how systems run in production, not just how they look
 - 🤝 **Open to:** freelance web projects and internships. Get in touch via LinkedIn or email below
 ---
