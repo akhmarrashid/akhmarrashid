@@ -24,7 +24,7 @@ I build web and mobile products for Malaysian users, from Laravel/Vue backends t
 |---|---|---|
 | **[Tabung](LINK)** | iOS savings-pot app: accounts, pots, split allocations | SwiftUI, SwiftData, XcodeGen |
 | **[MenuLokal](LINK)** | QR-based ordering system for local restaurants | Laravel, Vue |
-| **[Barber Booking System](LINK)** | Barbershop booking and management system | N/A |
+| **[BBMS](LINK)** | Barbershop booking and management system | N/A |
  
 ---
  
