@@ -1,11 +1,11 @@
 <h1>Hi, I'm Akhmar 👋</h1>
  
-**Full-stack developer and Information Systems Engineering student at UiTM, based in Johor, Malaysia.**
-I build web and mobile products for Malaysian users, from Laravel/Vue backends to native iOS apps.
+**Full-stack developer and Information Systems Engineering student, based in Johor, Malaysia.**
+I build web and mobile products.
  
 - 🔨 **Building now:** **Tabung**, a native iOS savings app (SwiftUI + SwiftData) that splits one deposit across multiple savings pots
-- 🎓 B.Sc. Information System Engineering @ UiTM Jasin
-- 🛡️ CompTIA Network+ · EC-Council ECSS. I care about how systems run in production, not just how they look
+- 🎓 B.Sc. Information System Engineering @ UiTM
+- 🛡️ CompTIA Network+ · EC-Council ECSS
 - 🤝 **Open to:** freelance web projects and internships. Get in touch via LinkedIn or email below
 ---
  
@@ -20,7 +20,7 @@ I build web and mobile products for Malaysian users, from Laravel/Vue backends t
  
 ### 📌 Projects
  
-| Project | What it is | Stack |
+| Project | Description | Stack |
 |---|---|---|
 | **[Tabung](https://github.com/akhmarrashid/tabung)** | iOS savings-pot app: accounts, pots, split allocations | SwiftUI, SwiftData, XcodeGen |
 | **[MenuLokal](LINK)** | QR-based ordering system for local restaurants | Laravel, Vue |
