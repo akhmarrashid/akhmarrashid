@@ -22,15 +22,15 @@ I build web and mobile products.
  
 | Project | Description | Stack |
 |---|---|---|
-| **[Tabung](https://github.com/akhmarrashid/tabung)** | iOS savings-pot app: accounts, pots, split allocations | SwiftUI, SwiftData, XcodeGen |
-| **[MenuLokal](LINK)** | QR-based ordering system for local restaurants | Laravel, Vue |
-| **[BBMS](LINK)** | Barbershop booking and management system | N/A |
+| **Tabung** | iOS savings-pot app: accounts, pots, split allocations | SwiftUI, SwiftData, XcodeGen |
+| **MenuLokal** | QR-based ordering system for local restaurants | Laravel, Vue |
+| **BBMS** | Barbershop booking and management system | N/A |
  
 ---
  
 ### 📫 Contact
  
-[LinkedIn](https://www.linkedin.com/in/akhmarrashid-dev/) · [Email](mailto:akhmarrashid@gmail.com) · [Portfolio](PORTFOLIO_URL)
+[LinkedIn](https://www.linkedin.com/in/akhmarrashid-dev/) · [Email](mailto:akhmarrashid@gmail.com) · [Portfolio](https://portfolio-v1-azure-nine.vercel.app)
  
 <!-- Optional: keep ONE stats card once you have 10+ public repos with real activity -->
  
