@@ -1,9 +1,9 @@
 <h1>Hi, I'm Akhmar 👋</h1>
  
 **Full-stack developer and Information Systems Engineering student, based in Johor, Malaysia.**
-I build web and mobile products.
+
+Software should be simple.
  
-- 🔨 **Building now:** **Tabung**, a native iOS savings app (SwiftUI + SwiftData) that splits one deposit across multiple savings pots
 - 🎓 B.Sc. Information System Engineering @ UiTM
 - 🛡️ CompTIA Network+ · EC-Council ECSS
 - 🤝 **Open to:** freelance web projects and internships. Get in touch via LinkedIn or email below
