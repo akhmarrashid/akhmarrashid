@@ -3,7 +3,7 @@
 **Full-stack developer and Information Systems Engineering student, based in Johor, Malaysia.**
  
 - 🎓 B.Sc. Information System Engineering @ UiTM
-- 🤝 Open to freelance web projects and internships. Get in touch via LinkedIn or email below
+- 🤝 Open to freelance projects, internships and other opportunities. Get in touch via LinkedIn or email below
 ---
  
 ### 🧰 Stack
