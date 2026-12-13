@@ -1,12 +1,9 @@
 <h1>Hi, I'm Akhmar 👋</h1>
  
 **Full-stack developer and Information Systems Engineering student, based in Johor, Malaysia.**
-
-Software should be simple.
  
 - 🎓 B.Sc. Information System Engineering @ UiTM
-- 🛡️ CompTIA Network+ · EC-Council ECSS
-- 🤝 **Open to:** freelance web projects and internships. Get in touch via LinkedIn or email below
+- 🤝 Open to freelance web projects and internships. Get in touch via LinkedIn or email below
 ---
  
 ### 🧰 Stack
@@ -33,6 +30,8 @@ Software should be simple.
 ### 📫 Contact
  
 [LinkedIn](https://www.linkedin.com/in/akhmarrashid-dev/) · [Email](mailto:akhmarrashid@gmail.com) · [Portfolio](https://portfolio-v1-azure-nine.vercel.app)
- 
+
+
+ **"Software should be simple."**
 <!-- Optional: keep ONE stats card once you have 10+ public repos with real activity -->
  
