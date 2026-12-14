@@ -29,7 +29,7 @@
  
 ### 📫 Contact
  
-[LinkedIn](https://www.linkedin.com/in/akhmarrashid-dev/) · [Email](mailto:akhmarrashid@gmail.com) · [Portfolio](https://portfolio-v1-azure-nine.vercel.app)
+[LinkedIn](https://www.linkedin.com/in/akhmarrashid-dev/) · [Email](mailto:akhmarrashid@gmail.com) · [Portfolio](https://akhmarrashid.vercel.app)
 
 
  **"Software should be simple."**
