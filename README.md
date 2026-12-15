@@ -32,6 +32,5 @@
 [LinkedIn](https://www.linkedin.com/in/akhmarrashid-dev/) · [Email](mailto:akhmarrashid@gmail.com) · [Portfolio](https://akhmarrashid.vercel.app)
 
 
- **"Software should be simple."**
 <!-- Optional: keep ONE stats card once you have 10+ public repos with real activity -->
  
