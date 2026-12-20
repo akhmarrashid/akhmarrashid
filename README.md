@@ -23,7 +23,6 @@
 | **MenuLokal** | QR-based ordering system for local restaurants | Laravel, Vue |
 | **CounselLink** | Counselling booking and referral system for a college, in progress | Laravel, PHP, Docker |
 | **SlotSenang** | Appointment booking with deposits for small service businesses, in progress | FastAPI, Supabase, Nuxt 3 |
-| **BBMS** | Barbershop booking and management system | N/A |
  
 ---
  
