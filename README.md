@@ -2,16 +2,18 @@
  
 **Full-stack developer and Information Systems Engineering student, based in Johor, Malaysia.**
  
-- 🎓 B.Sc. Information System Engineering @ UiTM
-- 🤝 Open to freelance projects, internships and other opportunities. Get in touch via LinkedIn or email below
+- 🎓 B.Sc. Information Systems Engineering @ UiTM
+- 🏢 Founder and developer at [Arkoda](https://arkoda.my)
+- 📜 CompTIA Network+ · EC-Council Certified Security Specialist (ECSS)
+- 🤝 Open to freelance and part-time work during the semester, and internships in my semester break (July to September). Get in touch via LinkedIn or email below
 ---
  
 ### 🧰 Stack
  
-**Backend:** Laravel · PHP · Django · FastAPI · Node.js · Python
-**Frontend:** Vue.js · Nuxt · Quasar
-**Mobile:** Swift · SwiftUI · SwiftData
-**Data & Ops:** MySQL · Grafana · Git
+**Web:** Laravel · PHP · Vue.js · Nuxt · Quasar · JavaScript · Tailwind CSS  
+**Back end:** FastAPI · Python · REST APIs  
+**Mobile:** Swift · SwiftUI · SwiftData  
+**Data & Ops:** PostgreSQL · MySQL · Docker · Grafana · Git
  
 ---
  
@@ -19,17 +21,13 @@
  
 | Project | Description | Stack |
 |---|---|---|
-| **Tabung** | iOS savings-pot app: accounts, pots, split allocations | SwiftUI, SwiftData, XcodeGen |
-| **MenuLokal** | QR-based ordering system for local restaurants | Laravel, Vue |
-| **CounselLink** | Counselling booking and referral system for a college, in progress | Laravel, PHP, Docker |
-| **SlotSenang** | Appointment booking with deposits for small service businesses, in progress | FastAPI, Supabase, Nuxt 3 |
- 
+| **[Tabung](https://github.com/akhmarrashid/tabung)** | iOS app that splits one bank balance into savings pots | SwiftUI, SwiftData |
+| **MenuLokal** | QR ordering for small restaurants, in development | Laravel, Vue 3 |
+| **CounselLink** | Counselling booking and referrals for colleges, in development | Laravel, Vue 3, PostgreSQL |
+| **SlotSenang** | Booking pages for barbershops and clinics, prototype | FastAPI, Supabase, Nuxt 3 |
+
 ---
  
 ### 📫 Contact
  
 [LinkedIn](https://www.linkedin.com/in/akhmarrashid-dev/) · [Email](mailto:akhmarrashid@gmail.com) · [Portfolio](https://akhmarrashid.vercel.app)
-
-
-<!-- Optional: keep ONE stats card once you have 10+ public repos with real activity -->
- 
