@@ -3,7 +3,7 @@
 ### A bit about me
 - 🎓 B.Sc. Information Systems Engineering @ UiTM
 - 🏢 Founder and developer at [Arkoda](https://arkoda.my)
-- 🤝 Open to freelance and part-time work, also internships in my semester break (usually July to September). Get in touch via LinkedIn or email below
+- 🤝 Open to freelance and part-time work, also internships in my semester break (usually July to September). Lets get in touch!
 ---
  
 ### Stack, so far
