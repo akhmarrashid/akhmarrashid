@@ -4,7 +4,6 @@
  
 - 🎓 B.Sc. Information Systems Engineering @ UiTM
 - 🏢 Founder and developer at [Arkoda](https://arkoda.my)
-- 📜 CompTIA Network+ · EC-Council Certified Security Specialist (ECSS)
 - 🤝 Open to freelance and part-time work during the semester, and internships in my semester break (July to September). Get in touch via LinkedIn or email below
 ---
  
