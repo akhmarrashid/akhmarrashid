@@ -1,4 +1,4 @@
-<h1>Hi, I'm Akhmar 👋</h1>
+<h1>Hi, I'm Akhmar with an R</h1>
 
 ### A bit about me
 - 🎓 B.Sc. Information Systems Engineering @ UiTM
