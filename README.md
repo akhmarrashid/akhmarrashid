@@ -1,14 +1,12 @@
 <h1>Hi, I'm Akhmar 👋</h1>
- 
-**Full-stack developer and Information Systems Engineering student, based in Johor, Malaysia.**
- 
+
+### A bit about me
 - 🎓 B.Sc. Information Systems Engineering @ UiTM
 - 🏢 Founder and developer at [Arkoda](https://arkoda.my)
 - 🤝 Open to freelance and part-time work, also internships in my semester break (usually July to September). Get in touch via LinkedIn or email below
 ---
  
-### 🧰 Stack
- 
+### Stack, so far
 **Web:** Laravel · PHP · Vue.js · Nuxt · Quasar · JavaScript · Tailwind CSS  
 **Back end:** FastAPI · Python · REST APIs  
 **Mobile:** Swift · SwiftUI · SwiftData  
@@ -16,7 +14,7 @@
  
 ---
  
-### 📌 Projects
+### Projects, for now
  
 | Project | Description | Stack |
 |---|---|---|
@@ -27,6 +25,6 @@
 
 ---
  
-### 📫 Contact
+### Hit me up 
  
 [LinkedIn](https://www.linkedin.com/in/akhmarrashid-dev/) · [Email](mailto:akhmarrashid@gmail.com) · [Portfolio](https://akhmarrashid.vercel.app)
