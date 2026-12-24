@@ -2,7 +2,7 @@
 
 ---
  
-### Stack, so far
+### My Stack, so far
 **Web:** Laravel · PHP · Vue.js · Nuxt · Quasar · JavaScript · Tailwind CSS  
 **Back end:** FastAPI · Python · REST APIs  
 **Mobile:** Swift · SwiftUI · SwiftData  
@@ -10,7 +10,7 @@
  
 ---
  
-### Projects, for now
+### And Projects, for now
  
 | Project | Description | Stack |
 |---|---|---|
