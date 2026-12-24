@@ -1,7 +1,7 @@
 <h1>Hi, I'm Akhmar with an R</h1>
 
 ### A bit about me
-- 🎓 B.Sc. Information Systems Engineering @ UiTM
+- 🎓 B.IS Information Systems Engineering @ UiTM
 - 🏢 Founder and developer at [Arkoda](https://arkoda.my)
 - 🤝 Open to freelance and part-time work, also internships in my semester break (usually July to September). Lets get in touch!
 ---
