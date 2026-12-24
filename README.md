@@ -21,8 +21,8 @@
 
 ---
 
-- 🤝 Open to freelance and part-time work, also internships in my semester break (usually July to September). Lets get in touch!
+🤝 Open to freelance and part-time work, also internships in my semester break (usually July to September).
  
-### Hit me up 
+### Lets get in touch!
  
 [LinkedIn](https://www.linkedin.com/in/akhmarrashid-dev/) · [Email](mailto:akhmarrashid@gmail.com) · [Portfolio](https://akhmarrashid.vercel.app)
